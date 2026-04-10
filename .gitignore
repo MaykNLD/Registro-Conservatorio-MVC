@@ -1,0 +1,34 @@
+# Compiled output
+*.class
+target/
+bin/
+
+
+# Log files
+*.log
+
+# Packaged artifacts
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Data files — student records are generated at runtime, not versioned
+datosPersonas/
+
+# Eclipse IDE
+.settings/
+.project
+.classpath
+bin/
+.metadata/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
